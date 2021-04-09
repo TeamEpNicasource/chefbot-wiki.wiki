@@ -3,7 +3,7 @@
 TODO: Tell what the project is about and all the participants
 
 
-## Micro-services
+## `Micro-services`
 
 ### Interactive messages
 
@@ -33,7 +33,7 @@ TODO: Tell what the project is about and all the participants
 * TODO: Write available and required endpoints here
 
 
-## 3rd party services
+## `3rd party services`
 
 
 ### Reminders CRON
@@ -47,7 +47,7 @@ TODO: Tell what the project is about and all the participants
 
 
 
-## Storage
+## `Storage`
 
 ### Contentful
 
