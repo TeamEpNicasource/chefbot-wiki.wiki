@@ -13,6 +13,8 @@ The Chefbot project is a Slack bot that facilitates the meal selection process. 
 
 ## `Micro-services`
 
+![chefbot-ms-diagram](https://chefbotassets.s3-us-west-2.amazonaws.com/ChefbotMicroSerivcesDiagram.png)
+
 ### Interactive messages
 
 This service is in charge of handling user UI interactions in Slack. When a user interacts with a button or dropdown this service provides the interactivity and changes the content dynamically returning templates that Slack is able to render.
@@ -75,4 +77,3 @@ This is a schedule task (AWS Events Bridge Event) that fires a Lambda function t
 ### Contentful
 
 This is the appropriate headless CMS for this use case, it provides a user-friendly UI which the chef can use to feed the meal catalog as well as drinks and dessert. This will be the daily-basis tool for the chef where he/she can create new and delicious menus and publish them. Once a menu is published a WebHook sends a notification to the Interactive Messages MS to start the process of meal selection again.
-
